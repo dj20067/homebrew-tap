@@ -1,8 +1,8 @@
 class AgentInsight < Formula
   desc "AI 智能体每日交互、算力吞吐与结对习惯统计洞察系统 (Agent Insight)"
   homepage "https://github.com/yeziyu/homebrew-tap"
-  url "file:///Users/yeziyu/Code/Workspace/homebrew-tap/archive/agent-insight-2.0.0.tar.gz"
-  sha256 "f3c2612bab6caa4c0fc3799c28d6388aa576334f9c2b08ffc086a08a0fb58190" # 将被打包脚本自动替换为真实的 sha256
+  url "https://github.com/dj20067/homebrew-tap/releases/download/v2.0.0/agent-insight-2.0.0.tar.gz"
+  sha256 "c09c5fc924841dcfaba258572b6ffaafdd5f06c958b6972e6a403b61ecc5e423"
   license "MIT"
 
   depends_on "python@3.11"
